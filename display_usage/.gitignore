@@ -1,0 +1,10 @@
+.tools/
+.venv/
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+bridge/config.toml
+bridge/state/
+__pycache__/
+*.pyc

@@ -1,0 +1,34 @@
+[server]
+listen = "0.0.0.0"
+port = 8765
+token_env = "DISPLAY_USAGE_TOKEN"
+cache_seconds = 60
+cache_file = "state/cache.json"
+
+[codex]
+command = "codex"
+timeout_seconds = 15
+primary_limit_id = "codex"
+
+[codex.labels]
+codex = "CODEX"
+codex_bengalfox = "CODEX SPARK"
+
+[cursor]
+dashboard_url = "https://cursor.com/dashboard/spending"
+profile_dir = "state/cursor-native-profile"
+browser_executable = ""
+headless = true
+settle_seconds = 15
+stable_seconds = 3
+usage_regex = ""
+debug_text_file = ""
+timeout_seconds = 30
+
+[weather]
+endpoint = "https://api.open-meteo.com/v1/forecast"
+location = "SHANGHAI"
+latitude = 31.2304
+longitude = 121.4737
+timezone = "Asia/Shanghai"
+timeout_seconds = 10

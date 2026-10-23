@@ -1,0 +1,137 @@
+menu "Coding balance display"
+
+config USAGE_WIFI_SSID
+    string "Wi-Fi SSID"
+    default ""
+
+config USAGE_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+
+config USAGE_WIFI_BSSID
+    string "Optional Wi-Fi BSSID lock (AA:BB:CC:DD:EE:FF)"
+    default ""
+
+config USAGE_WIFI_STATIC_IP
+    string "Optional static IPv4 address"
+    default ""
+
+config USAGE_WIFI_GATEWAY
+    string "Static IPv4 gateway"
+    default "192.168.1.1"
+
+config USAGE_WIFI_NETMASK
+    string "Static IPv4 netmask"
+    default "255.255.255.0"
+
+config USAGE_WIFI_DNS
+    string "Static IPv4 DNS server"
+    default "192.168.1.1"
+
+config USAGE_BRIDGE_URL
+    string "Bridge usage URL"
+    default "http://192.168.1.100:8765/v1/usage"
+
+config USAGE_BRIDGE_TOKEN
+    string "Bridge bearer token"
+    default "change-me"
+
+config USAGE_BRIDGE_TIMEOUT_SECONDS
+    int "Bridge request timeout in seconds"
+    range 5 120
+    default 45
+
+config USAGE_REFRESH_MINUTES
+    int "Fetch interval in minutes"
+    range 1 1440
+    default 1
+
+config USAGE_DISPLAY_CALIBRATION
+    bool "Show one static display calibration frame"
+    default n
+
+config USAGE_REFRESH_HTTP_PORT
+    int "Manual refresh HTTP port"
+    range 1024 65535
+    default 8080
+
+config USAGE_TIMEZONE
+    string "POSIX timezone used by the clock"
+    default "CST-8"
+
+config USAGE_FOOTER_TEXT
+    string "Fixed footer text"
+    default "Lucas ♥ FiFi"
+
+config USAGE_FULL_REFRESH_EVERY
+    int "Full refresh after this many partial refreshes"
+    range 1 100
+    default 30
+
+choice USAGE_INTERMEDIATE_REFRESH
+    prompt "Refresh mode between periodic full refreshes"
+    default USAGE_INTERMEDIATE_REFRESH_PARTIAL
+
+config USAGE_INTERMEDIATE_REFRESH_PARTIAL
+    bool "Partial refresh (fastest, periodic full refresh required)"
+
+config USAGE_INTERMEDIATE_REFRESH_FAST
+    bool "Fast full-screen refresh (about 1.5 seconds)"
+
+endchoice
+
+choice USAGE_EPD_PROFILE
+    prompt "E-paper panel profile"
+    default USAGE_EPD_PROFILE_HINK_E042A13
+
+config USAGE_EPD_PROFILE_MOCK
+    bool "Mock/log only (safe default)"
+
+config USAGE_EPD_PROFILE_HINK_E042A13
+    bool "HINK-E042A13-A0 / GDEY042T81 (400x300)"
+
+endchoice
+
+config USAGE_EPD_PIN_CLK
+    int "EPD CLK GPIO"
+    default 1
+
+config USAGE_EPD_PIN_DIN
+    int "EPD DIN/MOSI GPIO"
+    default 0
+
+config USAGE_EPD_PIN_CS
+    int "EPD CS GPIO"
+    default 2
+
+config USAGE_EPD_PIN_DC
+    int "EPD DC GPIO"
+    default 3
+
+config USAGE_EPD_PIN_RST
+    int "EPD RES/RST GPIO"
+    default 4
+
+config USAGE_EPD_PIN_BUSY
+    int "EPD BUSY GPIO"
+    default 5
+
+config USAGE_EPD_BUSY_ACTIVE_HIGH
+    bool "BUSY is active high"
+    default y
+
+config USAGE_EPD_SPI_CLOCK_HZ
+    int "EPD SPI clock in Hz"
+    range 100000 10000000
+    default 500000
+
+config USAGE_EPD_SOFTWARE_SPI
+    bool "Use software SPI (recommended for this display wiring)"
+    default y
+
+config USAGE_EPD_SOFTWARE_SPI_DELAY_US
+    int "Software SPI half-period delay in microseconds"
+    range 1 100
+    default 5
+
+endmenu

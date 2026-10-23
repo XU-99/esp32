@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Display Usage Bridge
+Comment=Codex and Cursor usage bridge for ESP32 e-paper
+Exec=@SERVICE_SCRIPT@ start
+Terminal=false
+X-GNOME-Autostart-enabled=true

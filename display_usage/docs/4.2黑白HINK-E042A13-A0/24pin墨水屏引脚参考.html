@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24pin墨水屏通用引脚定义</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #3498db;
+            margin: 25px 0 15px;
+            font-size: 1.4rem;
+        }
+        h3 {
+            color: #2980b9;
+            margin: 20px 0 10px;
+            font-size: 1.2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            overflow-x: auto;
+            display: block;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #e8f4fd;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            color: #856404;
+        }
+        .note {
+            background-color: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            color: #0c5460;
+        }
+        .key-pin {
+            background-color: #e3f2fd;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>24pin墨水屏（0.5mm FPC）通用引脚定义</h1>
+
+        <div class="note">
+            <strong>重要说明</strong>：无绝对统一的国际标准，不同厂家/型号（黑白/三色/大尺寸）在电源/扩展引脚有差异，务必核对屏幕原厂手册！
+        </div>
+
+        <h2>一、核心SPI功能引脚（通用版）</h2>
+        <p>以下为多数主流品牌（微雪、Good Display、Adafruit）共用的核心引脚，是驱动墨水屏的必备引脚：</p>
+        <table>
+            <tr>
+                <th>信号名</th>
+                <th>别名</th>
+                <th>功能说明</th>
+                <th>电平/用法</th>
+            </tr>
+            <tr class="key-pin">
+                <td>3.3V/VDD</td>
+                <td>VCC</td>
+                <td>主电源</td>
+                <td>3.3V，严禁接5V</td>
+            </tr>
+            <tr class="key-pin">
+                <td>GND/VSS</td>
+                <td>GND</td>
+                <td>地</td>
+                <td>0V</td>
+            </tr>
+            <tr class="key-pin">
+                <td>BUSY</td>
+                <td>-</td>
+                <td>忙信号</td>
+                <td>高/低表示忙（常见低忙，以手册为准）</td>
+            </tr>
+            <tr class="key-pin">
+                <td>RES/RST</td>
+                <td>RESET</td>
+                <td>复位</td>
+                <td>低电平有效</td>
+            </tr>
+            <tr class="key-pin">
+                <td>DC/A0</td>
+                <td>D/C</td>
+                <td>数据/命令选择</td>
+                <td>高=数据，低=命令</td>
+            </tr>
+            <tr class="key-pin">
+                <td>CS</td>
+                <td>CS#</td>
+                <td>SPI片选</td>
+                <td>低电平有效</td>
+            </tr>
+            <tr class="key-pin">
+                <td>SCK</td>
+                <td>SCL</td>
+                <td>SPI时钟</td>
+                <td>主机输出</td>
+            </tr>
+            <tr class="key-pin">
+                <td>SDI/MOSI</td>
+                <td>DIN</td>
+                <td>SPI数据输入</td>
+                <td>主机→墨水屏</td>
+            </tr>
+        </table>
+
+        <h2>二、完整24pin引脚参考表（Good Display通用标准）</h2>
+        <table>
+            <tr>
+                <th>引脚号</th>
+                <th>信号</th>
+                <th>功能</th>
+                <th>适用说明</th>
+            </tr>
+            <tr><td>1</td><td>NC</td><td>空脚</td><td>多数型号</td></tr>
+            <tr><td>2</td><td>GDR</td><td>栅极驱动输出</td><td>驱动电路侧</td></tr>
+            <tr><td>3</td><td>RESE</td><td>电流检测电阻端</td><td>升压控制</td></tr>
+            <tr><td>4</td><td>NC</td><td>空脚</td><td>-</td></tr>
+            <tr><td>5</td><td>VDHR</td><td>红色驱动电压（三色屏）</td><td>黑白屏悬空</td></tr>
+            <tr><td>6</td><td>TSCL</td><td>温度传感器I2C SCL</td><td>SSD1677等内置传感器</td></tr>
+            <tr><td>7</td><td>TSDA</td><td>温度传感器I2C SDA</td><td>需上拉电阻</td></tr>
+            <tr><td>8</td><td>BS</td><td>总线模式选择</td><td>低=4线SPI</td></tr>
+            <tr><td>9</td><td>BUSY</td><td>忙输出</td><td>低电平表示正在刷新</td></tr>
+            <tr><td>10</td><td>RES#</td><td>复位（低有效）</td><td>-</td></tr>
+            <tr><td>11</td><td>DC#</td><td>数据/命令</td><td>-</td></tr>
+            <tr><td>12</td><td>CS#</td><td>SPI片选</td><td>-</td></tr>
+            <tr><td>13</td><td>SCL/CLK</td><td>SPI时钟</td><td>-</td></tr>
+            <tr><td>14</td><td>SDA/SDI</td><td>SPI数据</td><td>-</td></tr>
+            <tr><td>15</td><td>VDDIO</td><td>IO逻辑电源</td><td>3.3V</td></tr>
+            <tr><td>16</td><td>VDD</td><td>内核电源</td><td>3.3V</td></tr>
+            <tr><td>17</td><td>GND/VSS</td><td>地</td><td>0V</td></tr>
+            <tr><td>18</td><td>VDDL</td><td>内部LDO输出</td><td>接电容到地</td></tr>
+            <tr><td>19</td><td>VPP</td><td>OTP/高压电源</td><td>大尺寸/三色</td></tr>
+            <tr><td>20</td><td>VDH</td><td>源极正驱动电压</td><td>接电容</td></tr>
+            <tr><td>21</td><td>VGH</td><td>栅极正驱动电压</td><td>接电容</td></tr>
+            <tr><td>22</td><td>VDL</td><td>源极负驱动电压</td><td>接电容</td></tr>
+            <tr><td>23</td><td>VGL</td><td>栅极负驱动电压</td><td>接电容</td></tr>
+            <tr><td>24</td><td>VCOM</td><td>公共电极电压</td><td>接电容稳压</td></tr>
+        </table>
+
+        <h2>三、使用注意事项</h2>
+        <div class="warning">
+            <ul>
+                <li>物理形态：24pin FPC 0.5mm间距，蓝色/银色胶带一侧为pin1；ZIF连接器插反会烧毁屏幕！</li>
+                <li>电源要求：所有电源引脚仅接3.3V，严禁接5V；GND引脚需可靠接地。</li>
+                <li>高压引脚：VCOM、VGH、VGL等高压引脚严禁直接接3.3V/GND，仅在驱动板对应电容位置处理。</li>
+                <li>空脚/扩展脚：NC引脚直接悬空即可；温度传感器TSCL/TSDA若不用，也悬空，不要短路。</li>
+            </ul>
+        </div>
+
+        <footer>
+            24pin墨水屏引脚参考 | 数据来源：Good Display手册、SSD1677驱动IC手册
+        </footer>
+    </div>
+</body>
+</html>
