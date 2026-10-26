@@ -28,13 +28,15 @@ bash scripts/flash_demo.sh
 bash scripts/flash_demo.sh /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_48:CA:43:A4:CA:88-if00
 ```
 
-安装器固定 Arduino CLI **1.5.1**、Arduino-ESP32 **3.3.8**，将工具和下载缓存隔离在本项目的 `.tools/`。编译选项是 ESP32S3 Dev Module、16 MB Flash、OPI PSRAM、Hardware CDC/JTAG、开机 USB CDC，以及 `app3M_fat9M_16MB` 分区。该分区包含两个 3 MiB 程序槽和约 9.9 MiB FATFS 空间；当前图片放在程序只读区，没有使用 FATFS。
+安装器固定 Arduino CLI **1.5.1**、Arduino-ESP32 **3.3.8**，将编译工具隔离在本项目的 `.tools/`，安装成功后自动删除下载缓存。编译选项是 ESP32S3 Dev Module、16 MB Flash、OPI PSRAM、Hardware CDC/JTAG、开机 USB CDC，以及 `app3M_fat9M_16MB` 分区。该分区包含两个 3 MiB 程序槽和约 9.9 MiB FATFS 空间；当前图片放在程序只读区，没有使用 FATFS。
 
-输出位于忽略的 `firmware/build/`。烧录会替换设备现有固件；本次已先将完整 16 MiB 原 Flash 备份到 `.tools/backups/before-screen-demo-48ca43a4ca88.bin`（权限 600，不提交仓库）。备份 SHA256：
+输出位于忽略的 `firmware/build/`。烧录会替换设备现有固件；本次已先备份完整 16 MiB 原 Flash，现以 gzip 压缩为 1,021,628 字节，存放于 [`docs/flash-backups/`](../docs/flash-backups/README.md)，解压后逐字节核验一致。原始数据 SHA256：
 
 ```text
 639b654abd76ca661e43698ec149e8dee6e3b1a23c21bde39dd9388eacea3723
 ```
+
+板子运行不依赖电脑上的工具链和构建产物。无需再次编译时，可在 `bluetooth_homekit/` 下运行 `rm -rf .tools firmware/build` 清理；下次构建前重新执行安装脚本。原始 Flash 备份位于 `docs/`，不受此清理影响。
 
 ## 图片来源与修改
 

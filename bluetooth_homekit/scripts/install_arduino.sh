@@ -58,3 +58,6 @@ PY
 "$cli" version
 "$cli" --config-file "$config" core update-index
 "$cli" --config-file "$config" core install "esp32:esp32@$core_version"
+
+# Installation archives are no longer needed once the toolchain is installed.
+rm -rf -- "$project_root/.tools/arduino-downloads"

@@ -25,6 +25,7 @@ bluetooth_homekit/
     ├── sources.md           # 官方资料索引与下载来源
     ├── chip-info.txt        # esptool 只读查询的实机信息
     ├── usb-inventory.json   # 本次主机 USB 扫描快照
+    ├── flash-backups/       # 原始 Flash 压缩备份与校验值
     └── datasheets/          # 官方原理图、LCD 和芯片 datasheet
 ```
 

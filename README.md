@@ -16,4 +16,4 @@
 
 所有忽略规则统一维护在根目录的 [`.gitignore`](.gitignore)，排除本机配置、登录会话、虚拟环境、工具链和构建产物；电脑桥接配置从 `display_usage/bridge/config.example.toml` 创建。
 
-各项目的 `.tools/` 存放安装脚本下载的本机编译工具链（ESP-IDF 或 Arduino CLI、ESP32 编译器等）及缓存，不提交到仓库。`bluetooth_homekit/.tools/backups/` 还保存了刷机前的原始 Flash 备份，清理缓存时应保留。
+各项目的 `.tools/` 仅供本机编译，存放 ESP-IDF 或 Arduino CLI、ESP32 编译器等；板子运行不依赖它，删除后可通过安装脚本重建。Bluetooth HomeKit 的安装脚本会在安装成功后删除下载缓存。刷机前的原始 Flash 备份独立保存在 [`bluetooth_homekit/docs/flash-backups/`](bluetooth_homekit/docs/flash-backups/README.md)。
