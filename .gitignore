@@ -26,8 +26,17 @@ htmlcov/
 build/
 dist/
 
+# ESP32 dependencies, local firmware configuration and generated assets
+managed_components/
+sdkconfig
+sdkconfig.old
+**/firmware/src/generated/
+
+# Display usage bridge local configuration and state
+/display_usage/bridge/config.toml
+/display_usage/bridge/cursor-manual.json
+/display_usage/bridge/state/
+
 # Operating system files
 .DS_Store
 Thumbs.db
-
-# Subprojects maintain additional ignores in their own .gitignore files.

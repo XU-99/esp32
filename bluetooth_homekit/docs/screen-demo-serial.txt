@@ -1,0 +1,20 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037ce56
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30c0
+entry 0x403c88b8
+
+Bluetooth HomeKit / screen demo v1
+Chip=ESP32-S3 rev=2 Flash=16777216 PSRAM=8388608
+IMU: QMI8658 not detected on SDA48/SCL47
+Board profile: ESP32-S3-LCD-1.47, backlight GPIO48
+SCREEN_DEMO_READY: 172x320, 110080 bytes from Flash, BL=48
+RGB: GPIO38 R=12 G=0 B=0
+RGB: GPIO38 R=0 G=12 B=0
+RGB: GPIO38 R=0 G=0 B=12
+RGB: GPIO38 R=0 G=8 B=8
