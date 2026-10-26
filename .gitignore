@@ -37,9 +37,8 @@ sdkconfig.old
 /display_usage/bridge/cursor-manual.json
 /display_usage/bridge/state/
 
-# Local full Flash dumps, including compressed backups
+# Uncompressed local copy of the archived original Flash backup
 /bluetooth_homekit/docs/flash-backups/*.bin
-/bluetooth_homekit/docs/flash-backups/*.bin.gz
 
 # Operating system files
 .DS_Store
