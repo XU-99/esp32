@@ -7,7 +7,7 @@
 | 目录 | 内容 |
 | --- | --- |
 | [`display_usage/`](display_usage/README.md) | 使用 Waveshare ESP32-C6-Zero 和 4.2 英寸黑白墨水屏显示 Codex / Cursor 用量，包含电脑桥接服务、固件、安装与烧录脚本、硬件资料。 |
-| [`bluetooth_homekit/`](bluetooth_homekit/README.md) | Waveshare ESP32-S3-LCD-1.47 屏幕图片与 RGB 灯 demo、Bluetooth / HomeKit 接入方案、USB 扫描工具与硬件资料。 |
+| [`bluetooth_homekit/`](bluetooth_homekit/README.md) | ESP32-S3-LCD-1.47 将蓝牙温湿度计、插座灯、两台空调伴侣和电暖器接入 HomeKit，提供板载显示和局域网维护页。 |
 | [`Test/`](Test/ARC_PROGRESS_IMPLEMENTATION.md) | 150° 环状渐变进度条的实现说明与示例。 |
 
 ## 使用

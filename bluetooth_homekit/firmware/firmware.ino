@@ -1,1 +1,1 @@
-// Arduino sketch entry. The screen demo is implemented in src/main.cpp.
+// Application entry and module orchestration are implemented in src/main.cpp.
