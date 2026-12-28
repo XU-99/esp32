@@ -7,10 +7,13 @@
 | 目录 | 内容 |
 | --- | --- |
 | [`display_usage/`](display_usage/README.md) | 使用 Waveshare ESP32-C6-Zero 和 4.2 英寸黑白墨水屏显示 Codex / Cursor 用量，包含电脑桥接服务、固件、安装与烧录脚本、硬件资料。 |
+| [`bluetooth_homekit/`](bluetooth_homekit/README.md) | ESP32-S3-LCD-1.47 将蓝牙温湿度计、插座灯、两台空调伴侣和电暖器接入 HomeKit，提供板载显示和局域网维护页。 |
 | [`Test/`](Test/ARC_PROGRESS_IMPLEMENTATION.md) | 150° 环状渐变进度条的实现说明与示例。 |
 
 ## 使用
 
 墨水屏项目的接线、桥接服务配置、ESP-IDF 安装、固件构建与烧录步骤见 [display_usage/README.md](display_usage/README.md)。
 
-本机配置、登录会话、虚拟环境、工具链和构建产物由根目录及各子项目的 `.gitignore` 排除；电脑桥接配置从 `display_usage/bridge/config.example.toml` 创建。
+所有忽略规则统一维护在根目录的 [`.gitignore`](.gitignore)，排除本机配置、登录会话、虚拟环境、工具链和构建产物；电脑桥接配置从 `display_usage/bridge/config.example.toml` 创建。
+
+各项目的 `.tools/` 仅供本机编译，存放 ESP-IDF 或 Arduino CLI、ESP32 编译器等；板子运行不依赖它，删除后可通过安装脚本重建。Bluetooth HomeKit 的安装脚本会在安装成功后删除下载缓存。刷机前的原始 Flash 备份独立保存在 [`bluetooth_homekit/docs/flash-backups/`](bluetooth_homekit/docs/flash-backups/README.md)。

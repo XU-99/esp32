@@ -1,0 +1,159 @@
+{
+  "captured_at_utc": "2026-10-23T08:14:52+00:00",
+  "usb_devices": [
+    {
+      "sysfs_name": "2-1",
+      "bus_number": "2",
+      "device_number": "7",
+      "vendor_id": "05e3",
+      "product_id": "0625",
+      "manufacturer": "GenesysLogic",
+      "product": "USB3.2 Hub",
+      "serial": null,
+      "speed_mbps": "10000"
+    },
+    {
+      "sysfs_name": "2-1.1",
+      "bus_number": "2",
+      "device_number": "8",
+      "vendor_id": "05e3",
+      "product_id": "0626",
+      "manufacturer": "GenesysLogic",
+      "product": "USB3.1 Hub",
+      "serial": null,
+      "speed_mbps": "5000"
+    },
+    {
+      "sysfs_name": "2-1.1.2",
+      "bus_number": "2",
+      "device_number": "9",
+      "vendor_id": "0bda",
+      "product_id": "8156",
+      "manufacturer": "Realtek",
+      "product": "USB 10/100/1G/2.5G LAN",
+      "serial": "4F13D26255",
+      "speed_mbps": "5000"
+    },
+    {
+      "sysfs_name": "3-1",
+      "bus_number": "3",
+      "device_number": "8",
+      "vendor_id": "05e3",
+      "product_id": "0610",
+      "manufacturer": "GenesysLogic",
+      "product": "USB2.1 Hub",
+      "serial": null,
+      "speed_mbps": "480"
+    },
+    {
+      "sysfs_name": "3-1.1",
+      "bus_number": "3",
+      "device_number": "9",
+      "vendor_id": "05e3",
+      "product_id": "0610",
+      "manufacturer": "GenesysLogic",
+      "product": "USB2.1 Hub",
+      "serial": null,
+      "speed_mbps": "480"
+    },
+    {
+      "sysfs_name": "3-1.1.3",
+      "bus_number": "3",
+      "device_number": "11",
+      "vendor_id": "343c",
+      "product_id": "0000",
+      "manufacturer": "xxxxxxxx",
+      "product": "USB Type-C Digital AV Adapter",
+      "serial": "000000000000",
+      "speed_mbps": "12"
+    },
+    {
+      "sysfs_name": "3-10",
+      "bus_number": "3",
+      "device_number": "5",
+      "vendor_id": "0bda",
+      "product_id": "b86a",
+      "manufacturer": "Realtek",
+      "product": "Bluetooth Radio",
+      "serial": "00e04c000001",
+      "speed_mbps": "12"
+    },
+    {
+      "sysfs_name": "3-4",
+      "bus_number": "3",
+      "device_number": "16",
+      "vendor_id": "303a",
+      "product_id": "1001",
+      "manufacturer": "Espressif",
+      "product": "USB JTAG/serial debug unit",
+      "serial": "48:CA:43:A4:CA:88",
+      "speed_mbps": "12"
+    },
+    {
+      "sysfs_name": "3-9",
+      "bus_number": "3",
+      "device_number": "3",
+      "vendor_id": "30c9",
+      "product_id": "011f",
+      "manufacturer": "DUZLT0A8QM0B0S",
+      "product": "HP FHD Camera",
+      "serial": "01.00.00",
+      "speed_mbps": "480"
+    },
+    {
+      "sysfs_name": "usb1",
+      "bus_number": "1",
+      "device_number": "1",
+      "vendor_id": "1d6b",
+      "product_id": "0002",
+      "manufacturer": "Linux 7.0.0-38-generic xhci-hcd",
+      "product": "xHCI Host Controller",
+      "serial": "0000:00:0d.0",
+      "speed_mbps": "480"
+    },
+    {
+      "sysfs_name": "usb2",
+      "bus_number": "2",
+      "device_number": "1",
+      "vendor_id": "1d6b",
+      "product_id": "0003",
+      "manufacturer": "Linux 7.0.0-38-generic xhci-hcd",
+      "product": "xHCI Host Controller",
+      "serial": "0000:00:0d.0",
+      "speed_mbps": "20000"
+    },
+    {
+      "sysfs_name": "usb3",
+      "bus_number": "3",
+      "device_number": "1",
+      "vendor_id": "1d6b",
+      "product_id": "0002",
+      "manufacturer": "Linux 7.0.0-38-generic xhci-hcd",
+      "product": "xHCI Host Controller",
+      "serial": "0000:00:14.0",
+      "speed_mbps": "480"
+    },
+    {
+      "sysfs_name": "usb4",
+      "bus_number": "4",
+      "device_number": "1",
+      "vendor_id": "1d6b",
+      "product_id": "0003",
+      "manufacturer": "Linux 7.0.0-38-generic xhci-hcd",
+      "product": "xHCI Host Controller",
+      "serial": "0000:00:14.0",
+      "speed_mbps": "10000"
+    }
+  ],
+  "serial_ports": [
+    {
+      "device": "/dev/ttyACM0",
+      "device_node_present": true,
+      "read_write_access": true,
+      "usb_device": "3-4",
+      "by_id": [
+        "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_48:CA:43:A4:CA:88-if00"
+      ]
+    }
+  ]
+}
