@@ -58,6 +58,7 @@ PY
 "$cli" version
 "$cli" --config-file "$config" core update-index
 "$cli" --config-file "$config" core install "esp32:esp32@$core_version"
+"$cli" --config-file "$config" lib install 'HomeSpan@2.1.8' 'NimBLE-Arduino@2.5.1'
 
 # Installation archives are no longer needed once the toolchain is installed.
 rm -rf -- "$project_root/.tools/arduino-downloads"

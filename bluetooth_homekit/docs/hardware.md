@@ -103,7 +103,7 @@
 
 芯片具备 BLE 通信和 Wi-Fi 联网所需硬件，乐鑫 ESP HomeKit SDK 的支持列表包含 ESP32-S3。具体 BLE 角色、目标蓝牙设备、HomeKit 服务和传输方式需随功能方案确定；硬件支持 BLE 不等同于已经具备任意蓝牙设备到 HomeKit 的桥接能力。
 
-当前固件已实现图片显示、RGB 灯珠和只读 IMU 身份探测，尚未实现 BLE 温湿度接收或 HomeKit。标准版无 IMU；[1.47B 官方资料](https://docs.waveshare.com/ESP32-S3-LCD-1.47B) 中的 QMI8658、GPIO46 背光与 USB-C 接口不适用于本次确认的标准版。
+2026-10-23 的演示固件实现了图片显示、RGB 灯珠和只读 IMU 身份探测。2026-11-16 的后续实现加入 BLE 温湿度接收和 HomeKit 服务，具体完成范围见 [验证记录](validation.md)。标准版无 IMU；[1.47B 官方资料](https://docs.waveshare.com/ESP32-S3-LCD-1.47B) 中的 QMI8658、GPIO46 背光与 USB-C 接口不适用于本次确认的标准版。
 
 ## USB 扫描说明
 
