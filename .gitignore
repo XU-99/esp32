@@ -40,6 +40,10 @@ sdkconfig.old
 # Uncompressed local copy of the archived original Flash backup
 /bluetooth_homekit/docs/flash-backups/*.bin
 
+# Matrix Flash includes device-specific Bluetooth keys
+/imu_matrix/docs/flash-backups/*.bin
+/imu_matrix/docs/flash-backups/*.bin.gz
+
 # Operating system files
 .DS_Store
 Thumbs.db

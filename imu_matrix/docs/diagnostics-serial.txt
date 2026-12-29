@@ -1,0 +1,117 @@
+Captured 2026-10-26T06:58:36+00:00
+Port: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_D4:05:92:40:8E:64-if00
+DTR/RTS reset disabled; command=None
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403831ae
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30c0
+entry 0x403c88b8
+IMU_MATRIX_DIAGNOSTICS_START version=3
+HARDWARE chip=ESP32-S3 revision=2 cpu_mhz=240 cores=2 flash_bytes=4194304 psram_bytes=2097152 psram_free=2095104
+PSRAM_TEST PASS tested_bytes=1048576 patterns=2
+MATRIX_INIT PASS leds=64 pin=14 max_channel=1 visual_confirmation=pending
+IMU_INIT PASS address=0x6B who=0x05 revision=0x7C accel_range_g=4 gyro_range_dps=512 odr_hz=117.5
+WIFI_SCAN PASS networks=5 passive=1
+BLE_SCAN PASS devices=10 passive=1
+MODE autotest
+IMU_MATRIX_READY
+LED_COLOR intended=red order=RGB channel=12
+STATUS uptime_ms=6908 samples=1 imu_errors=0 changed=0 matrix_frames=2 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=536 accel_g=0.06042,0.76294,-0.67908 gyro_dps=-10.9219,2.0000,-0.5469 temp_c=40.55 norm_g=1.02317 norm_range=1.02317,1.02317 age_ms=2
+LED_COLOR intended=green order=RGB channel=12
+STATUS uptime_ms=7906 samples=109 imu_errors=0 changed=0 matrix_frames=50 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=644 accel_g=0.06165,0.76709,-0.68152 gyro_dps=1.5938,1.7812,-0.2031 temp_c=40.64 norm_g=1.02796 norm_range=1.01449,1.03155 age_ms=0
+LED_COLOR intended=blue order=RGB channel=12
+STATUS uptime_ms=8908 samples=217 imu_errors=0 changed=0 matrix_frames=98 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=752 accel_g=0.06250,0.76453,-0.68274 gyro_dps=-4.8594,1.4844,-0.1719 temp_c=40.64 norm_g=1.02691 norm_range=1.01449,1.03477 age_ms=0
+LED_SCAN index=0
+LED_SCAN index=1
+LED_SCAN index=2
+LED_SCAN index=3
+LED_SCAN index=4
+LED_SCAN index=5
+STATUS uptime_ms=9914 samples=325 imu_errors=0 changed=0 matrix_frames=147 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=860 accel_g=0.06128,0.76746,-0.68054 gyro_dps=-2.6406,1.7812,-0.3594 temp_c=40.71 norm_g=1.02756 norm_range=1.01449,1.03477 age_ms=0
+LED_SCAN index=6
+LED_SCAN index=7
+LED_SCAN index=8
+LED_SCAN index=9
+LED_SCAN index=10
+LED_SCAN index=11
+LED_SCAN index=12
+LED_SCAN index=13
+LED_SCAN index=14
+LED_SCAN index=15
+LED_SCAN index=16
+LED_SCAN index=17
+LED_SCAN index=18
+LED_SCAN index=19
+LED_SCAN index=20
+LED_SCAN index=21
+STATUS uptime_ms=10914 samples=433 imu_errors=0 changed=0 matrix_frames=195 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=968 accel_g=0.06018,0.76465,-0.67957 gyro_dps=-1.5469,1.8906,-0.2344 temp_c=40.75 norm_g=1.02475 norm_range=1.01449,1.03477 age_ms=0
+LED_SCAN index=22
+LED_SCAN index=23
+LED_SCAN index=24
+LED_SCAN index=25
+LED_SCAN index=26
+LED_SCAN index=27
+LED_SCAN index=28
+LED_SCAN index=29
+LED_SCAN index=30
+LED_SCAN index=31
+LED_SCAN index=32
+LED_SCAN index=33
+LED_SCAN index=34
+LED_SCAN index=35
+LED_SCAN index=36
+LED_SCAN index=37
+LED_SCAN index=38
+STATUS uptime_ms=11920 samples=541 imu_errors=0 changed=0 matrix_frames=244 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1076 accel_g=0.06030,0.76501,-0.67834 gyro_dps=-4.0156,1.9219,-0.3906 temp_c=40.75 norm_g=1.02422 norm_range=1.01449,1.03477 age_ms=0
+LED_SCAN index=39
+LED_SCAN index=40
+LED_SCAN index=41
+LED_SCAN index=42
+LED_SCAN index=43
+LED_SCAN index=44
+LED_SCAN index=45
+LED_SCAN index=46
+LED_SCAN index=47
+LED_SCAN index=48
+LED_SCAN index=49
+LED_SCAN index=50
+LED_SCAN index=51
+LED_SCAN index=52
+LED_SCAN index=53
+LED_SCAN index=54
+LED_SCAN index=55
+STATUS uptime_ms=12920 samples=649 imu_errors=0 changed=0 matrix_frames=292 matrix_errors=0 mode=autotest order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1184 accel_g=0.06152,0.76465,-0.68481 gyro_dps=0.7344,1.5625,-0.1250 temp_c=40.73 norm_g=1.02832 norm_range=1.01449,1.03477 age_ms=0
+LED_SCAN index=56
+LED_SCAN index=57
+LED_SCAN index=58
+LED_SCAN index=59
+LED_SCAN index=60
+LED_SCAN index=61
+LED_SCAN index=62
+LED_SCAN index=63
+MODE tilt
+STATUS uptime_ms=13924 samples=757 imu_errors=0 changed=0 matrix_frames=341 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1292 accel_g=0.06116,0.76453,-0.68262 gyro_dps=-2.5625,1.9062,-0.2812 temp_c=40.71 norm_g=1.02675 norm_range=1.01449,1.03477 age_ms=2
+STATUS uptime_ms=14926 samples=865 imu_errors=0 changed=0 matrix_frames=389 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1400 accel_g=0.06091,0.76526,-0.67786 gyro_dps=-0.2969,1.8125,-0.3125 temp_c=40.73 norm_g=1.02412 norm_range=1.01449,1.03477 age_ms=0
+STATUS uptime_ms=15930 samples=973 imu_errors=0 changed=0 matrix_frames=438 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1508 accel_g=0.06006,0.75989,-0.67957 gyro_dps=-5.1406,1.8438,-0.3750 temp_c=40.73 norm_g=1.02120 norm_range=1.01449,1.03477 age_ms=2
+STATUS uptime_ms=16930 samples=1081 imu_errors=0 changed=0 matrix_frames=486 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1616 accel_g=0.06018,0.77075,-0.68176 gyro_dps=-4.4531,1.8438,-0.2812 temp_c=40.68 norm_g=1.03077 norm_range=1.01449,1.03477 age_ms=0
+STATUS uptime_ms=17933 samples=1189 imu_errors=0 changed=0 matrix_frames=534 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1724 accel_g=0.05981,0.76709,-0.67798 gyro_dps=-10.0312,1.8594,-0.3125 temp_c=40.63 norm_g=1.02550 norm_range=1.01449,1.03579 age_ms=0
+STATUS uptime_ms=18937 samples=1297 imu_errors=0 changed=0 matrix_frames=583 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=1832 accel_g=0.05811,0.76880,-0.67603 gyro_dps=-0.2812,2.1875,-0.5156 temp_c=40.64 norm_g=1.02540 norm_range=1.01449,1.03579 age_ms=0
