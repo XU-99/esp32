@@ -1,0 +1,27 @@
+{
+  "captured_at_utc": "2026-10-26T07:03:02+00:00",
+  "usb_devices": [
+    {
+      "sysfs_name": "3-1.2",
+      "bus_number": "3",
+      "device_number": "6",
+      "vendor_id": "303a",
+      "product_id": "1001",
+      "manufacturer": "Espressif",
+      "product": "USB JTAG/serial debug unit",
+      "serial": "D4:05:92:40:8E:64",
+      "speed_mbps": "12"
+    }
+  ],
+  "serial_ports": [
+    {
+      "device": "/dev/ttyACM0",
+      "device_node_present": true,
+      "read_write_access": true,
+      "usb_device": "3-1.2",
+      "by_id": [
+        "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_D4:05:92:40:8E:64-if00"
+      ]
+    }
+  ]
+}

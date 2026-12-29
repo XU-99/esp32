@@ -1,0 +1,13 @@
+Captured 2026-10-26T07:07:46+00:00
+Port: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_D4:05:92:40:8E:64-if00
+DTR/RTS idle asserted; command='-'; command_sent=True
+
+2 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+STATUS uptime_ms=283755 samples=29799 imu_errors=0 changed=0 matrix_frames=13371 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=30355 accel_g=0.07141,0.79089,-0.65027 gyro_dps=-3.2812,1.8750,-0.2812 temp_c=39.21 norm_g=1.02638 norm_range=0.97883,1.09089 age_ms=2
+STATUS uptime_ms=283757 samples=29799 imu_errors=0 changed=0 matrix_frames=13371 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=30355 accel_g=0.07141,0.79089,-0.65027 gyro_dps=-3.2812,1.8750,-0.2812 temp_c=39.21 norm_g=1.02638 norm_range=0.97883,1.09089 age_ms=4
+STATUS uptime_ms=284756 samples=29907 imu_errors=0 changed=0 matrix_frames=13419 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=30463 accel_g=0.07068,0.79260,-0.65161 gyro_dps=-3.3906,1.7500,-0.3125 temp_c=39.20 norm_g=1.02850 norm_range=0.97883,1.09089 age_ms=0
+STATUS uptime_ms=285762 samples=30015 imu_errors=0 changed=0 matrix_frames=13468 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1
+IMU_SAMPLE address=0x6B who=0x05 counter=30571 accel_g=0.07068,0.79224,-0.65039 gyro_dps=-3.2500,1.8906,-0.2656 temp_c=39.19 norm_g=1.02744 norm_range=0.97883,1.09089 age_ms=0

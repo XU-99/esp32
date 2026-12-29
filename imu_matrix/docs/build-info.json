@@ -1,0 +1,17 @@
+{
+  "captured_at_utc": "2026-10-26T07:03:00+00:00",
+  "diagnostics_version": 3,
+  "arduino_cli": "1.5.1",
+  "arduino_esp32": "3.3.8",
+  "fqbn": "esp32:esp32:esp32s3:FlashSize=4M,PSRAM=enabled,USBMode=hwcdc,CDCOnBoot=cdc,PartitionScheme=huge_app",
+  "program_bytes": 1128295,
+  "static_data_bytes": 54216,
+  "app_binary_bytes": 1128448,
+  "app_binary_sha256": "6eefd8fb250499101772e5ddf274c07f4aa3b65c281a8132e1507fc9f306289b",
+  "target_mac": "d4:05:92:40:8e:64",
+  "flash_write_hash_verified": true,
+  "verified_sections": 4,
+  "scan_indices_sent": 64,
+  "last_runtime_status": "STATUS uptime_ms=18937 samples=1297 imu_errors=0 changed=0 matrix_frames=583 matrix_errors=0 mode=tilt order=RGB rotation=0 serpentine=0 tilt_swap_xy=1 tilt_flip_x=1 tilt_flip_y=0 max_channel=1",
+  "visual_status": "User observed tilt point; complete per-LED color/layout verification remains pending."
+}
